@@ -1,0 +1,37 @@
+label	domain	text
+1	restaurant	Yemekler çok lezzetliydi, garsonlar da güler yüzlüydü.
+0	restaurant	Siparişimiz bir saat sonra geldi ve soğuktu.
+1	restaurant	Fiyatlar uygun, porsiyonlar doyurucu. Tekrar geleceğiz.
+0	restaurant	Masalar kirliydi, kimse ilgilenmedi.
+1	restaurant	Tatlıları efsane, mutlaka deneyin.
+0	restaurant	Hesapta olmayan ürünler yazılmış, çok ayıp.
+1	movie	Senaryo sürükleyiciydi, oyunculuklar harikaydı.
+0	movie	İki saat boyunca sıkıldım, finali de berbattı.
+1	movie	Yılın en iyi filmi olabilir, herkese öneririm.
+0	movie	Fragmanı güzeldi ama film tam bir hayal kırıklığı.
+1	movie	Müzikleri ve görüntüleri muhteşem.
+0	movie	Oyuncular rollerini hiç taşıyamamış.
+1	app	Uygulama hızlı ve kullanımı çok kolay.
+0	app	Son güncellemeden beri sürekli çöküyor.
+1	app	Arayüz sade, aradığımı hemen buluyorum.
+0	app	Giriş yapamıyorum, destek ekibi de cevap vermiyor.
+1	app	Bildirimler tam zamanında geliyor, çok memnunum.
+0	app	Reklamlardan uygulamayı kullanmak mümkün değil.
+1	hotel	Oda tertemizdi, personel çok yardımcı oldu.
+0	hotel	Klima çalışmıyordu ve gece boyunca gürültü vardı.
+1	hotel	Kahvaltı zengin, manzara harika.
+0	hotel	Fotoğraflarla alakası yok, bir daha kalmam.
+1	hotel	Konumu çok merkezi, her yere yürüyerek gittik.
+0	hotel	Rezervasyonumuz kaybolmuş, saatlerce bekledik.
+1	service	Teknik servis sorunumu aynı gün çözdü.
+0	service	Üç kere aradım, hâlâ kimse gelmedi.
+1	service	Kurye çok kibardı, paket sağlam geldi.
+0	service	Kargo paketi ezik ve ıslak teslim edildi.
+1	service	Müşteri hizmetleri ilgili ve çözüm odaklı.
+0	service	Faturama haksız yere ek ücret yansıtılmış.
+1	tricky	Beklentim düşüktü ama gerçekten çok beğendim.
+0	tricky	Güzel görünüyor ama bir haftada bozuldu.
+1	tricky	Fena değil, fiyatına göre gayet iyi.
+0	tricky	Harika, tam da ihtiyacım olan şey: bir saat daha beklemek.
+1	tricky	Kötü yorumlara rağmen aldım, hiç pişman değilim.
+0	tricky	Çok güzel olurdu, keşke çalışsaydı.

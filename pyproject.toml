@@ -1,0 +1,46 @@
+[project]
+name = "trsent"
+version = "0.1.0"
+description = "Explainable Turkish sentiment analysis: TF-IDF + logistic regression, stdlib runtime and in-browser demo"
+readme = "README.md"
+authors = [{ name = "yusuftopal-eng" }]
+license = "MIT"
+requires-python = ">=3.13"
+dependencies = []
+
+[project.optional-dependencies]
+train = [
+    "numpy>=2.5.5",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+]
+api = [
+    "fastapi>=0.165.0",
+    "uvicorn[standard]>=0.55.0",
+]
+
+[project.scripts]
+trsent = "trsent.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.11.32,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+extend-exclude = ["web"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]  # Turkish letters (ı, İ) and typographic dashes are intended

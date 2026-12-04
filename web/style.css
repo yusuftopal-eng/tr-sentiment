@@ -1,0 +1,38 @@
+:root {
+  --bg: #f6f7f9; --panel: #fff; --text: #1d2330; --muted: #5f6b7a; --line: #e3e7ee;
+  --accent: #2563eb; --pos: #16a34a; --neg: #dc2626; --unsure: #b45309;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0f1218; --panel: #171b23; --text: #e6e9ef; --muted: #9aa4b2; --line: #2a303b; --accent: #60a5fa; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; display: grid; gap: 16px; }
+h1 { margin: 0; font-size: 32px; letter-spacing: -0.02em; }
+h2 { font-size: 15px; margin: 18px 0 4px; }
+.about h2 { margin-top: 0; }
+.lead { margin: 4px 0 0; color: var(--muted); }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+label { font-weight: 600; display: block; margin-bottom: 8px; }
+.hint { color: var(--muted); font-size: 13px; font-weight: 400; }
+textarea { width: 100%; resize: vertical; font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line);
+  border-radius: 10px; padding: 10px 12px; }
+textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.examples { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.examples button { font: inherit; font-size: 13px; color: var(--text); background: var(--bg); border: 1px solid var(--line);
+  border-radius: 99px; padding: 4px 10px; cursor: pointer; }
+.examples button:hover { border-color: var(--accent); }
+.verdict { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.badge { font-weight: 700; padding: 4px 12px; border-radius: 99px; color: #fff; }
+.badge.positive { background: var(--pos); } .badge.negative { background: var(--neg); } .badge.unsure { background: var(--unsure); }
+.prob { color: var(--muted); font-variant-numeric: tabular-nums; }
+.meter { position: relative; height: 10px; border-radius: 99px; background: var(--line); margin-top: 14px; overflow: visible; }
+.fill { height: 100%; border-radius: 99px; transition: width 0.15s; }
+.fill.positive { background: var(--pos); } .fill.negative { background: var(--neg); }
+.tick { position: absolute; top: -4px; width: 2px; height: 18px; background: var(--text); }
+.scale { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); margin-top: 4px; }
+.tokens { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.tok { padding: 3px 8px; border-radius: 6px; border: 1px solid var(--line); font-family: ui-monospace, Consolas, monospace; font-size: 14px; }
+a { color: var(--accent); }
+p { margin: 6px 0; }

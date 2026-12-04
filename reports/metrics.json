@@ -1,0 +1,326 @@
+{
+  "chosen": {
+    "model": "words (uni+bigrams)",
+    "k": 79476,
+    "C": 16.0,
+    "threshold": 0.26
+  },
+  "validation": {
+    "n": 18767,
+    "accuracy": 0.9584,
+    "macro_f1": 0.8635,
+    "negative": {
+      "precision": 0.7518,
+      "recall": 0.7474,
+      "f1": 0.7496
+    },
+    "positive": {
+      "precision": 0.9771,
+      "recall": 0.9776,
+      "f1": 0.9773
+    },
+    "roc_auc": 0.9654,
+    "negative_pr_auc": 0.7783,
+    "confusion": [
+      [
+        1169,
+        395
+      ],
+      [
+        386,
+        16817
+      ]
+    ]
+  },
+  "test": {
+    "n": 39205,
+    "accuracy": 0.9611,
+    "macro_f1": 0.8597,
+    "negative": {
+      "precision": 0.7438,
+      "recall": 0.7372,
+      "f1": 0.7405
+    },
+    "positive": {
+      "precision": 0.9786,
+      "recall": 0.9793,
+      "f1": 0.979
+    },
+    "roc_auc": 0.9695,
+    "negative_pr_auc": 0.7783,
+    "confusion": [
+      [
+        2177,
+        776
+      ],
+      [
+        750,
+        35502
+      ]
+    ]
+  },
+  "test_at_0.5": {
+    "n": 39205,
+    "accuracy": 0.9551,
+    "macro_f1": 0.8552,
+    "negative": {
+      "precision": 0.6615,
+      "recall": 0.8266,
+      "f1": 0.7349
+    },
+    "positive": {
+      "precision": 0.9856,
+      "recall": 0.9655,
+      "f1": 0.9755
+    },
+    "roc_auc": 0.9695,
+    "negative_pr_auc": 0.7783,
+    "confusion": [
+      [
+        2441,
+        512
+      ],
+      [
+        1249,
+        35003
+      ]
+    ]
+  },
+  "runs": [
+    {
+      "model": "majority class",
+      "k": 0,
+      "C": null,
+      "val_macro_f1": 0.4783
+    },
+    {
+      "model": "unigrams",
+      "k": 18598,
+      "C": 1.0,
+      "val_macro_f1": 0.8154
+    },
+    {
+      "model": "unigrams",
+      "k": 18598,
+      "C": 4.0,
+      "val_macro_f1": 0.8202
+    },
+    {
+      "model": "unigrams",
+      "k": 18598,
+      "C": 16.0,
+      "val_macro_f1": 0.8129
+    },
+    {
+      "model": "words (uni+bigrams)",
+      "k": 25000,
+      "C": 1.0,
+      "val_macro_f1": 0.8313
+    },
+    {
+      "model": "words (uni+bigrams)",
+      "k": 25000,
+      "C": 4.0,
+      "val_macro_f1": 0.8407
+    },
+    {
+      "model": "words (uni+bigrams)",
+      "k": 25000,
+      "C": 16.0,
+      "val_macro_f1": 0.8419
+    },
+    {
+      "model": "words (uni+bigrams)",
+      "k": 50000,
+      "C": 1.0,
+      "val_macro_f1": 0.8352
+    },
+    {
+      "model": "words (uni+bigrams)",
+      "k": 50000,
+      "C": 4.0,
+      "val_macro_f1": 0.8476
+    },
+    {
+      "model": "words (uni+bigrams)",
+      "k": 50000,
+      "C": 16.0,
+      "val_macro_f1": 0.8472
+    },
+    {
+      "model": "words (uni+bigrams)",
+      "k": 79476,
+      "C": 1.0,
+      "val_macro_f1": 0.8383
+    },
+    {
+      "model": "words (uni+bigrams)",
+      "k": 79476,
+      "C": 4.0,
+      "val_macro_f1": 0.8539
+    },
+    {
+      "model": "words (uni+bigrams)",
+      "k": 79476,
+      "C": 16.0,
+      "val_macro_f1": 0.8548
+    },
+    {
+      "model": "words + char 3-5",
+      "k": 25000,
+      "C": 1.0,
+      "val_macro_f1": 0.8156
+    },
+    {
+      "model": "words + char 3-5",
+      "k": 25000,
+      "C": 4.0,
+      "val_macro_f1": 0.822
+    },
+    {
+      "model": "words + char 3-5",
+      "k": 25000,
+      "C": 16.0,
+      "val_macro_f1": 0.8263
+    },
+    {
+      "model": "words + char 3-5",
+      "k": 50000,
+      "C": 1.0,
+      "val_macro_f1": 0.8182
+    },
+    {
+      "model": "words + char 3-5",
+      "k": 50000,
+      "C": 4.0,
+      "val_macro_f1": 0.83
+    },
+    {
+      "model": "words + char 3-5",
+      "k": 50000,
+      "C": 16.0,
+      "val_macro_f1": 0.8366
+    },
+    {
+      "model": "words + char 3-5",
+      "k": 100000,
+      "C": 1.0,
+      "val_macro_f1": 0.8205
+    },
+    {
+      "model": "words + char 3-5",
+      "k": 100000,
+      "C": 4.0,
+      "val_macro_f1": 0.8352
+    },
+    {
+      "model": "words + char 3-5",
+      "k": 100000,
+      "C": 16.0,
+      "val_macro_f1": 0.8447
+    }
+  ],
+  "export_max_abs_diff": 2.79e-06,
+  "errors": {
+    "negative_predicted_positive": [
+      {
+        "text": "Çok sağlam bir şekilde paketlenmiş olarak elime ulaştı umarım işe yarar çok teşekkür ederim",
+        "p_positive": 1.0
+      },
+      {
+        "text": "Severek içyorm",
+        "p_positive": 1.0
+      },
+      {
+        "text": "Her sabah aç karna içiyorum umarım memnun kalırım, fiko önerisi ile aldım 🙏🏻",
+        "p_positive": 1.0
+      },
+      {
+        "text": "Gayet iyi kargolamada da iyi",
+        "p_positive": 1.0
+      },
+      {
+        "text": "Çok güzel bir ürün kizin severek kullandi",
+        "p_positive": 1.0
+      },
+      {
+        "text": "Çök güzel ben kullaniyorum",
+        "p_positive": 1.0
+      },
+      {
+        "text": "tavsiye ederim çocukların için kullanıyorum ben",
+        "p_positive": 1.0
+      },
+      {
+        "text": "guzel bir ürün hediye için teşekkürler.",
+        "p_positive": 1.0
+      },
+      {
+        "text": "Yorumlara bakarak aldim bakalim cocuklarda etkisi nasil olacak",
+        "p_positive": 0.999
+      },
+      {
+        "text": "Kullanıyorum ve memnunum . Fakat takıldığım kısım  şu ki her yorum da hediye için bir teşekkür görüyorum . Açıkcası eğer bir promosyon yapılıyorsa herkese yapılması gerektiğini düşünüyorum. Stok ile değişebilir bilgisini genelde geçiştirme olarak algılıyorum. Size tavsiyem madem bir hediyeniz var he",
+        "p_positive": 0.999
+      },
+      {
+        "text": "Etkili bir ürün düzenli kullanımda faydası var",
+        "p_positive": 0.999
+      },
+      {
+        "text": "çok kısa sürede elime ulaştı inş.şifa olur.",
+        "p_positive": 0.999
+      }
+    ],
+    "positive_predicted_negative": [
+      {
+        "text": "Yanlış ürün gönderildi solgar yerine ağda geldi şaka gibi",
+        "p_positive": 0.0
+      },
+      {
+        "text": "Kutusunun içinden toz paketi çıkmadı iade ettim",
+        "p_positive": 0.0
+      },
+      {
+        "text": "Hemen tekrar gönderim yapıcaz denildi iki hafta oldu asla tekrar gönderilmedi. Asla ürün almayın bu satıcıdan. Mesajları da koydum önce göndericez tekrar deyip sonra ancak iade alabiliriz diyolar bir de çöp olmuş ürünü ne diye tekrar yollayayım çöpe attım.",
+        "p_positive": 0.0
+      },
+      {
+        "text": "ürünüm elime ulaşmadı malesef teslim edildi diyor kargo firmasına diyecek bisey bulamiyorum",
+        "p_positive": 0.0
+      },
+      {
+        "text": "ürün  iyi gibi ben bi kutu bitirdim  iki kutu daha istedim, aras kargo berbat cok kötü  hic bi ürün elime ulaşmıyor.",
+        "p_positive": 0.0
+      },
+      {
+        "text": "Immun-s siparişi vermeme rağmen yanlış ürün geldi bu yüzden iade ediyorum.",
+        "p_positive": 0.0
+      },
+      {
+        "text": "kirik, paslanmis bir vaziyyetde geldi çok kötü",
+        "p_positive": 0.0
+      },
+      {
+        "text": "gönderdiğiniz ürün erimiş ve birbirine yapışmış hep şekilleri bozulmuş bu ne ya bu kadar para veriyoruz gelen ürün hamur gibi olmuş gerçekten yazık",
+        "p_positive": 0.0
+      },
+      {
+        "text": "Bi faydasını görmedim tamamen çöp",
+        "p_positive": 0.0
+      },
+      {
+        "text": "Fena ürün değil.",
+        "p_positive": 0.0
+      },
+      {
+        "text": "yanlış ürün genderilmiş malesef  iade  ettim",
+        "p_positive": 0.0
+      },
+      {
+        "text": "Eserfarma dan aldım arkadaşlar ! Sakın bu firmadan alışveriş yapmayın ! Yanlış ürün göndermiş 1. Ve 2. Pislik içinde tozlu bir naylon parçasına sarılmış ! İlacın kutusu çok perişan ! Çok kötü çok eczaneden , alışveriş yaptım ben",
+        "p_positive": 0.0
+      }
+    ]
+  }
+}

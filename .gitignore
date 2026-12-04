@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+dist/
+# Training data is downloaded (CC BY-SA 4.0), not committed.
+data/

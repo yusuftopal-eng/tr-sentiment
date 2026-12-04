@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>trsent · Turkish sentiment</title>
+  <meta name="description" content="Explainable Turkish sentiment analysis that runs entirely in your browser.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%2316a34a%22/%3E%3Cpath d=%22M9 19c2 3 4 4 7 4s5-1 7-4%22 stroke=%22white%22 stroke-width=%223%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%2211.5%22 cy=%2212%22 r=%222%22 fill=%22white%22/%3E%3Ccircle cx=%2220.5%22 cy=%2212%22 r=%222%22 fill=%22white%22/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>trsent</h1>
+      <p class="lead">Turkish sentiment analysis that runs entirely in your browser — and shows which words decided.</p>
+    </header>
+
+    <section class="card">
+      <label for="text">Review text <span class="hint">(Turkish)</span></label>
+      <textarea id="text" rows="4" maxlength="5000" spellcheck="false" placeholder="Yorumunuzu yazın…"></textarea>
+      <div class="examples" id="examples" aria-label="Examples"></div>
+    </section>
+
+    <section class="card result" id="result" aria-live="polite" hidden>
+      <div class="verdict">
+        <span class="badge" id="badge"></span>
+        <span class="prob" id="prob"></span>
+      </div>
+      <div class="meter" aria-hidden="true">
+        <div class="fill" id="fill"></div>
+        <div class="tick" id="tick" title="decision threshold"></div>
+      </div>
+      <div class="scale"><span>negative</span><span>positive</span></div>
+
+      <h2>How the model read it</h2>
+      <p class="hint">Text after normalisation (lowercase, Turkish letters folded, repeats squeezed). Green pushed towards
+        positive, red towards negative; hover for the exact contribution.</p>
+      <div class="tokens" id="tokens"></div>
+    </section>
+
+    <section class="card about">
+      <h2>About the model</h2>
+      <p id="about">Loading model…</p>
+      <p>TF-IDF over word unigrams and bigrams with a class-balanced logistic regression. Being linear, each score
+        splits exactly into per-word contributions — that is what you see above. Nothing you type leaves this page.</p>
+      <p class="hint">Trained on the <a href="https://github.com/turkish-nlp-suite/Vitamins-Supplements-Reviews">Vitamins and
+        Supplements Customer Reviews</a> dataset by Duygu Altinok (Turkish NLP Suite), licensed
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; the model weights are shared under the same
+        license. It knows e-commerce product reviews best; tweets, news or sarcasm are outside what it has seen.</p>
+      <p class="hint"><a href="https://github.com/yusuftopal-eng/tr-sentiment">Source code on GitHub</a></p>
+    </section>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
